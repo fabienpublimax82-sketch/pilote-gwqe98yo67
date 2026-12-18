@@ -2594,5 +2594,7 @@ function sPoseView(){ const S = pStats(), F = FP(); if (!sOpenR) { sOpenR = new 
  GO.addEventListener('click', go); IN.addEventListener('keydown', function(ev){ if (ev.key === 'Enter') { ev.preventDefault(); go(); } });
  show();
  dbAll('dossiers').then(function(all){ if (all && all.length && role0 === need) { quick(); hide(); if (MODE !== want) setMode(want); var tries = 0, t = setInterval(function(){ tries++; if (D || tries > 25) { clearInterval(t); return; } var rb = document.querySelector('#recent button[data-rec]'); if (rb) { clearInterval(t); rb.click(); } }, 300); } }).catch(function(){}); })();</script>
+<!-- pastille « ← Hub » quand ouvert depuis le hub -->
+<script src="https://fabienpublimax82-sketch.github.io/pmx-hub/retour.js" defer></script>
 </body>
 </html>
